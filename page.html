@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cutest Dog Picture</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 1024px; height: 1024px; overflow: hidden; background: #F7EAD3; }
+  svg { display: block; width: 1024px; height: 1024px; }
+</style>
+</head>
+<body>
+<svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Golden retriever puppy in a wicker basket with autumn leaves and a red scarf">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#FDF6E3"/>
+      <stop offset="55%" stop-color="#F7E9CB"/>
+      <stop offset="100%" stop-color="#EFD9AC"/>
+    </radialGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0C47E"/>
+      <stop offset="60%" stop-color="#E2A854"/>
+      <stop offset="100%" stop-color="#D1913F"/>
+    </linearGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D99E4E"/>
+      <stop offset="100%" stop-color="#B57A2E"/>
+    </linearGradient>
+    <linearGradient id="basket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B57E46"/>
+      <stop offset="100%" stop-color="#8A5A2C"/>
+    </linearGradient>
+    <linearGradient id="scarf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D64541"/>
+      <stop offset="100%" stop-color="#A93226"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+    <filter id="soft2" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <!-- maple leaf symbol: five lobes plus a stem, so it reads as a leaf, not a star -->
+    <g id="maple">
+      <path d="M0 -32 L7 -14 L25 -25 L18 -6 L35 4 L15 8 L22 25 L5 15 L0 33 L-5 15 L-22 25 L-15 8 L-35 4 L-18 -6 L-25 -25 L-7 -14 Z"/>
+      <path d="M0 30 L0 48" stroke="#8A5A2C" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- warm cream background with soft morning light -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="230" cy="180" r="180" fill="#FBEBC2" opacity="0.55" filter="url(#soft)"/>
+  <circle cx="830" cy="120" r="140" fill="#FBEBC2" opacity="0.4" filter="url(#soft)"/>
+
+  <!-- soft drifting leaves in the background -->
+  <g opacity="0.5" filter="url(#soft2)">
+    <use href="#maple" transform="translate(150 300) rotate(-18) scale(0.9)" fill="#E8A13C"/>
+    <use href="#maple" transform="translate(880 260) rotate(24) scale(0.8)" fill="#D96C2C"/>
+    <use href="#maple" transform="translate(120 640) rotate(12) scale(0.8)" fill="#C94F2E"/>
+    <use href="#maple" transform="translate(920 640) rotate(-28) scale(0.9)" fill="#E8A13C"/>
+  </g>
+
+  <!-- ground shadow -->
+  <ellipse cx="512" cy="990" rx="400" ry="34" fill="#8A6A3A" opacity="0.18" filter="url(#soft)"/>
+
+  <!-- wicker basket -->
+  <g>
+    <path d="M182 830 L842 830 L812 1024 L212 1024 Z" fill="url(#basket)"/>
+    <path d="M182 830 L842 830 L836 880 L188 880 Z" fill="#9C6B35" opacity="0.7"/>
+    <g stroke="#7C4F26" stroke-width="5" fill="none" opacity="0.8">
+      <path d="M200 900 Q512 930 824 900"/>
+      <path d="M210 950 Q512 978 814 950"/>
+    </g>
+    <g stroke="#C99A5E" stroke-width="4" fill="none" opacity="0.7">
+      <path d="M260 836 L250 1024"/>
+      <path d="M380 836 L374 1024"/>
+      <path d="M512 836 L512 1024"/>
+      <path d="M644 836 L650 1024"/>
+      <path d="M764 836 L774 1024"/>
+    </g>
+    <ellipse cx="512" cy="830" rx="330" ry="52" fill="#A9713F"/>
+    <ellipse cx="512" cy="826" rx="306" ry="42" fill="#7C4F26"/>
+    <ellipse cx="512" cy="824" rx="290" ry="36" fill="#5E3A1C"/>
+  </g>
+
+  <!-- autumn leaves overflowing the basket -->
+  <g>
+    <use href="#maple" transform="translate(216 800) rotate(-20) scale(1.1)" fill="#D96C2C"/>
+    <use href="#maple" transform="translate(302 812) rotate(16) scale(0.9)" fill="#E8A13C"/>
+    <use href="#maple" transform="translate(806 800) rotate(22) scale(1.1)" fill="#C94F2E"/>
+    <use href="#maple" transform="translate(716 812) rotate(-14) scale(0.9)" fill="#E8A13C"/>
+  </g>
+
+  <!-- puppy chest and paws behind the basket rim -->
+  <g>
+    <path d="M360 700 Q512 660 664 700 L690 850 L334 850 Z" fill="url(#fur)"/>
+  </g>
+
+  <!-- floppy ears -->
+  <g>
+    <path d="M318 270 C220 300 178 430 200 560 C212 630 262 668 306 640 C348 614 352 500 344 400 C340 340 336 300 318 270 Z" fill="url(#ear)"/>
+    <path d="M706 270 C804 300 846 430 824 560 C812 630 762 668 718 640 C676 614 672 500 680 400 C684 340 688 300 706 270 Z" fill="url(#ear)"/>
+    <path d="M308 300 C250 340 226 440 240 540" fill="none" stroke="#9A6624" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+    <path d="M716 300 C774 340 798 440 784 540" fill="none" stroke="#9A6624" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  </g>
+
+  <!-- head -->
+  <path d="M512 168 C352 168 268 292 268 448 C268 584 372 690 512 690 C652 690 756 584 756 448 C756 292 672 168 512 168 Z" fill="url(#fur)"/>
+  <!-- forehead tuft -->
+  <path d="M470 196 Q486 150 512 176 Q528 142 548 178 Q566 150 578 196 Q545 178 512 190 Q479 178 470 196 Z" fill="#E8B96A"/>
+  <!-- cheek tufts -->
+  <path d="M268 480 Q240 520 262 556 Q282 520 292 486 Z" fill="#E8B96A"/>
+  <path d="M756 480 Q784 520 762 556 Q742 520 732 486 Z" fill="#E8B96A"/>
+
+  <!-- eyes: huge warm brown, glossy highlights -->
+  <g>
+    <circle cx="398" cy="428" r="58" fill="#3A2415"/>
+    <circle cx="398" cy="428" r="58" fill="none" stroke="#8A5A2C" stroke-width="4" opacity="0.6"/>
+    <circle cx="378" cy="406" r="20" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="392" cy="428" r="8" fill="#FFFFFF" opacity="0.7"/>
+    <circle cx="626" cy="428" r="58" fill="#3A2415"/>
+    <circle cx="626" cy="428" r="58" fill="none" stroke="#8A5A2C" stroke-width="4" opacity="0.6"/>
+    <circle cx="606" cy="406" r="20" fill="#FFFFFF" opacity="0.95"/>
+    <circle cx="620" cy="428" r="8" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+  <!-- gentle brow arcs -->
+  <path d="M340 348 Q398 322 456 348" fill="none" stroke="#C98A3D" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M568 348 Q626 322 684 348" fill="none" stroke="#C98A3D" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- blush -->
+  <ellipse cx="330" cy="540" rx="44" ry="24" fill="#E89B7A" opacity="0.35"/>
+  <ellipse cx="694" cy="540" rx="44" ry="24" fill="#E89B7A" opacity="0.35"/>
+
+  <!-- muzzle -->
+  <ellipse cx="512" cy="566" rx="156" ry="102" fill="#F6DCAE"/>
+  <!-- nose -->
+  <path d="M468 500 Q512 476 556 500 Q562 542 512 554 Q462 542 468 500 Z" fill="#2A180C"/>
+  <ellipse cx="494" cy="502" rx="14" ry="8" fill="#FFFFFF" opacity="0.35" transform="rotate(-18 494 502)"/>
+  <!-- mouth and tiny tongue -->
+  <path d="M512 554 L512 588 M512 588 Q468 622 438 592 M512 588 Q556 622 586 592" fill="none" stroke="#7A4A22" stroke-width="7" stroke-linecap="round"/>
+  <path d="M494 606 Q512 646 530 606 Q512 616 494 606 Z" fill="#E88A8A"/>
+  <!-- whisker dots -->
+  <g fill="#B57E35" opacity="0.6">
+    <circle cx="420" cy="560" r="4"/><circle cx="446" cy="584" r="4"/><circle cx="420" cy="606" r="4"/>
+    <circle cx="604" cy="560" r="4"/><circle cx="578" cy="584" r="4"/><circle cx="604" cy="606" r="4"/>
+  </g>
+
+  <!-- red scarf -->
+  <g>
+    <path d="M312 692 Q512 648 712 692 L712 762 Q512 802 312 762 Z" fill="url(#scarf)"/>
+    <path d="M312 692 Q512 648 712 692" fill="none" stroke="#E87A6E" stroke-width="5" opacity="0.6"/>
+    <path d="M380 716 Q512 688 644 716" fill="none" stroke="#7E1F16" stroke-width="4" opacity="0.5"/>
+    <rect x="668" y="700" width="62" height="56" rx="18" fill="#8E2A20" transform="rotate(8 699 728)"/>
+    <path d="M678 712 Q699 728 720 714" fill="none" stroke="#6E1D14" stroke-width="4" stroke-linecap="round"/>
+    <path d="M716 752 Q742 830 726 896 Q706 884 700 830 Q694 780 690 752 Z" fill="#C0392B"/>
+    <path d="M672 756 Q664 840 682 900 Q702 888 700 828 Q698 786 700 756 Z" fill="#A93226"/>
+  </g>
+
+  <!-- front paws resting on the basket rim -->
+  <g>
+    <ellipse cx="382" cy="842" rx="78" ry="44" fill="#E9B96E"/>
+    <ellipse cx="642" cy="842" rx="78" ry="44" fill="#E9B96E"/>
+    <path d="M352 812 Q356 842 348 868 M382 806 Q384 840 380 872 M412 812 Q410 842 416 868" fill="none" stroke="#B57E35" stroke-width="5" stroke-linecap="round"/>
+    <path d="M612 812 Q614 842 608 868 M642 806 Q640 840 644 872 M672 812 Q668 842 676 868" fill="none" stroke="#B57E35" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- crisp foreground leaves -->
+  <g>
+    <use href="#maple" transform="translate(96 930) rotate(-16) scale(1.2)" fill="#D96C2C"/>
+    <use href="#maple" transform="translate(928 930) rotate(20) scale(1.2)" fill="#C94F2E"/>
+    <use href="#maple" transform="translate(880 880) rotate(-8) scale(0.8)" fill="#E8A13C"/>
+  </g>
+</svg>
+</body>
+</html>
